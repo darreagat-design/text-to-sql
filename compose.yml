@@ -1,0 +1,9 @@
+services:
+  db:
+    image: pgvector/pgvector:pg18-trixie
+    ports:
+      - "${POSTGRES_PORT:-5434}:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: agentdb
